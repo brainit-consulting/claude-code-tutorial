@@ -61,3 +61,7 @@ https://brainit-consulting.github.io/claude-code-tutorial/kanban.html
 git clone https://github.com/brainit-consulting/claude-code-tutorial.git
 cd claude-code-tutorial
 open kanban.html
+
+## Support
+
+If this project helps you, you can support DreamForge Academy here: [Buy Me a Coffee](https://buymeacoffee.com/dreamforgeacademy).
